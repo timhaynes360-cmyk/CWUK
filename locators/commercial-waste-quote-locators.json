@@ -1,0 +1,92 @@
+{
+    "Step1InitialText": {
+        "locator": "page.getByText(' What type of waste do you need to dispose of? ')"
+    },
+    "Step1InputGeneralButton": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step1InputDryRecyclingButton": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step1InputFoodWasteButton": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step1InputHazardousButton": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step1InputClinicalButton": {
+        "locator": "page.getByText(' What type of waste do you need to dispose of? ')"
+    },
+    "Step1InputOtherMultipleButton": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step2InitialText": {
+        "locator": "page.getByText(' What waste collection do you require? ')"
+    },
+    "Step2InputOngoing": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step2InputOneOff": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step3InitialText": {
+        "locator": "page.getByText(' What type of customer are you? ')"
+    },
+    "Step3InputBusiness": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step3InputResidential": {
+        "locator": "page.getByRole('button', { name: 'General'})"
+    },
+    "Step4InitialText": {
+        "locator": "page.getByText(' What is the name of your company? ')"
+    },
+    "Step4SubText": {
+        "locator": "page.getByText(' Please enter the name (or trading name) of your business. ')"
+    },
+    "Step4CompanyNameInput": {
+        "locator": "page.locator('xpath=//*[@id=\"companyName0\"]')"
+    },
+    "Step4ContinueButton": {
+        "locator": "page.locator('xpath=/html/body/div[2]/div[4]/div[4]/div[2]/form/div[1]/div[5]/button')"
+    },
+    "Step5InitialText": {
+        "locator": "page.getByText('5. What is your company\\'s postcode? ')"
+    },
+    "Step5SubText": {
+        "locator": "page.getByText(' We use your postcode to locate the best deals, within your local area. ')"
+    },
+    "Step5CompanyPostcodeInput": {
+        "locator": "page.locator('xpath=//*[@id=\"companyPostcode0\"]')"
+    },
+    "Step6InitialText": {
+        "locator": "page.getByText('6. What is your full name? ')"
+    },
+    "Step6SubText": {
+        "locator": "page.getByText(' Please enter your forename and surname. ')"
+    },
+    "Step6FullNameInput": {
+        "locator": "page.locator('xpath=//*[@id=\"fullName0\"]')"
+    },
+    "Step7InitialText": {
+        "locator": "page.getByText('7. What is your email address? ')"
+    },
+    "Step7SubText": {
+        "locator": "page.getByText(' Enter your email address below. ')"
+    },
+    "Step7EmailInput": {
+        "locator": "page.locator('xpath=//*[@id=\"email0\"]')"
+    },
+    "Step8InitialText": {
+        "locator": "page.getByText('8. And finally, what is your number? ')"
+    },
+    "Step8SubText": {
+        "locator": "page.getByText(' Sometimes we need more information for your quote. No pressure. No obligation. ')"
+    },
+    "Step8PhoneInput": {
+        "locator": "page.locator('xpath=//*[@id=\"telephone10\"]')"
+    },
+    "Step9InitialText": {
+        "locator": "page.getByText('Your Summary. ')"
+    }
+}
